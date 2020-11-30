@@ -15,7 +15,7 @@ cmake -DCMAKE_BUILD_TYPE=Release . \
 make \
 cpack
 
-## Compilation on Windows:
+## Cross-compilation for Windows:
 
 cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=mingw-w64_toolchain.cmake . \
 make

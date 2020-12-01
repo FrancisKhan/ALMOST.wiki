@@ -13,3 +13,8 @@ The *heat transfer code* has been verified against simple analytical solutions \
 The *point kinetic code* has been verified using benchmarks from the following peer-reviewed article: [link](https://www.sciencedirect.com/science/article/pii/S0306454908001886)
 
 The comparisons can be seen in the spreadsheets in the inputs folder of the repository.
+
+### To run all the integration tests on your machine:
+
+ctest -VV (Linux) \
+.\test_almost.exe (Windows)

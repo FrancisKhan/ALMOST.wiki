@@ -1,4 +1,4 @@
-## Dependencies for Ubuntu 18.04 and 20.04:
+### Dependencies for Ubuntu 18.04 and 20.04:
 
 sudo apt-get install -y cmake \
 sudo apt-get install -y g++ \
@@ -9,13 +9,13 @@ sudo update-alternatives --set i686-w64-mingw32-g++ /usr/bin/i686-w64-mingw32-g+
 sudo update-alternatives --set x86_64-w64-mingw32-gcc /usr/bin/x86_64-w64-mingw32-gcc-posix \
 sudo update-alternatives --set x86_64-w64-mingw32-g++ /usr/bin/x86_64-w64-mingw32-g++-posix 
 
-## Compilation on Linux:
+### Compilation on Linux:
 
 cmake -DCMAKE_BUILD_TYPE=Release . \
 make \
 cpack
 
-## Cross-compilation for Windows:
+### Cross-compilation for Windows:
 
 cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=mingw-w64_toolchain.cmake . \
 make

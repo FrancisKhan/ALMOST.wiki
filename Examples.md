@@ -122,7 +122,7 @@ max_iteration_number 30
 
 ### Diffusion - Heat transfer coupled calculation
 
-This is a 1.0-meter cylindrical reactor with a zero incoming flux condition of the right. The spatial domain is divided into 50 cells of material *M1*. The diffusion solver performs the calculation with one energy group. The thermal conductivity is defined wit two parameters because is temperature-dependent. It is worth noting that for coupled calculation, a new solver section, *coupled*, is needed to define solver parameters like the relaxation one.
+This is a 1.0-meter cylindrical reactor with a zero incoming flux condition of the right. The spatial domain is divided into 50 cells of material *M1*. The diffusion solver performs the calculation with one energy group. The temperature-dependent thermal conductivity is defined with a linear law, while the neutron cross sections are defined with quadratic ones. It is worth noting that for coupled calculation, a new solver section, *coupled*, is needed to define solver parameters like the relaxation one.
 
 ```
 solvers heat diffusion

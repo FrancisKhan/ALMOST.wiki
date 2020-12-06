@@ -25,13 +25,13 @@ Not all of these parameters are needed by every solver.
 
 **heat_sources:** [*heat_sources, number of intervals*] [*heat_sources*] Heat source densities can be expressed by pairs or single values. In the first case, the value expressed by the first element of the pair will be repeated a number of times equal to the value of the second element of the pair. For instance. 30.0 3 means 30.0 30.0 30.0. The total number of heat source densities must be equal to the total number of intervals specified in the mesh keyword `{heat}`
 
-**power:** [*thermal power*] Thermal power value `{kinetics}`
+**initial_power:** [*initial thermal power*] Thermal power value `{kinetics}`
 
-**alpha:** [*mean generation time of the reactor*] Mean generation time of the reactor `{kinetics}`
+**generation_time:** [*mean generation time of the reactor*] Mean generation time of the reactor `{kinetics}`
 
-**lambda:** [*lambda1 ... lambda6*] Delayed neutrons group fractions `{kinetics}`
+**lambda:** [*lambda1 ... lambda6*] Delayed neutrons group decay constants `{kinetics}`
 
-**beta:** [*beta1 ... beta6*] Delayed neutrons group decay constants `{kinetics}`
+**beta:** [*beta1 ... beta6*] Delayed neutrons group fractions `{kinetics}`
 
 **times:** [*number of intervals, times*] Times can be expressed by pairs. For instance, 5 10.0 means 0.0 2.0 4.0 6.0 8.0 10.0. The total number of time intervals must be equal to the total number of reactivity values specified in the reactivities keyword `{kinetics}`
 

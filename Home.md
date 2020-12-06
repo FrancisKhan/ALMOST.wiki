@@ -7,6 +7,6 @@ ALMOST is being developed on Linux, however, it can be cross-compiled for Window
 Wiki content:
 * [Examples](https://github.com/FrancisKhan/ALMOST/wiki/Examples)
 * [Tests](https://github.com/FrancisKhan/ALMOST/wiki/Tests)
-* [Input sintax](https://github.com/FrancisKhan/ALMOST/wiki/Input-sintax)
+* [Input syntax](https://github.com/FrancisKhan/ALMOST/wiki/Input-syntax)
 * [Compilation](https://github.com/FrancisKhan/ALMOST/wiki/Compilation)
 

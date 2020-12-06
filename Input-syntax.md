@@ -39,7 +39,19 @@ Not all of these parameters are needed by every solver.
 
 ### Materials section keywords
 
-Coming soon...
+**ni(k)** [a0 + a1⋅T  + a1⋅T^2 + ... +] Number of neutrons emitted per fission from the k-th energy group. `{transport, diffusion}`
+
+**chi(k)** [a0 + a1⋅T  + a1⋅T^2 + ... +] Fraction of fission neutrons emitted in the k-th energy group. `{transport, diffusion}`
+
+**fission(k)** [a0 + a1⋅T  + a1⋅T^2 + ... +] Fission macroscopic cross section for the k-th energy group. `{transport, diffusion}`
+
+**total(k)** [a0 + a1⋅T  + a1⋅T^2 + ... +] Total macroscopic cross section for the k-th energy group. `{transport, diffusion}`
+
+**scattMatrix(k, j)** [a0 + a1⋅T  + a1⋅T^2 + ... +] Total macroscopic cross section for the k-th energy group to the j-th one. `{transport, diffusion}`
+
+**diffCoeff(k)** [a0 + a1⋅T  + a1⋅T^2 + ... +] Neutron diffusion coefficient for the k-th energy group. `{diffusion}`
+
+**thermal_conductivity** [a0 + a1⋅T  + a1⋅T^2 + ... +] Thermal conductivity. `{heat}`
 
 ### Solvers section keywords
 

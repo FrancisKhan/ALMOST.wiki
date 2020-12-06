@@ -47,7 +47,7 @@ Not all of these parameters are needed by every solver.
 
 **total(k)** [a0 + a1⋅T  + a1⋅T^2 + ... +] Total macroscopic cross section for the k-th energy group. `{transport, diffusion}`
 
-**scattMatrix(k, j)** [a0 + a1⋅T  + a1⋅T^2 + ... +] Total macroscopic cross section for the k-th energy group to the j-th one. `{transport, diffusion}`
+**scattMatrix(k, j)** [a0 + a1⋅T  + a1⋅T^2 + ... +] Scattering matrix from the k-th energy group to the j-th one. `{transport, diffusion}`
 
 **diffCoeff(k)** [a0 + a1⋅T  + a1⋅T^2 + ... +] Neutron diffusion coefficient for the k-th energy group. `{diffusion}`
 
@@ -55,7 +55,21 @@ Not all of these parameters are needed by every solver.
 
 ### Solvers section keywords
 
-Coming soon...
+**accuracy:** [*accuracy*] Solver accuracy `{diffusion, transport, heat, kinetics, coupled}`
+
+**max_iteration_number:** [*max*] Solver maximum iteration number `{diffusion, transport, heat, kinetics, coupled}`
+
+**albedo:** [*albedo*] [*a_left a_right*] Neutron albedo. For slab geometry and diffusion solver, it is possible to use different albedos for the left and right boundaries `{diffusion, transport}`
+
+**energies:** [*energies*] Number of neutron energies. `{diffusion, transport}`
+
+**heat_boundary_conditions:** [*a_left b_left c_left a_right b_right c_right*] [*a_right b_right c_right*] Heat transfer boundaries conditions. 6 parameters are needed for the slab geometry case, 3 parameters for the cylindrical and spherical ones. `{heat}`
+
+```
+A = 1 B = 0   C = Tw     Dirichlet condition
+A = 0 B = 1   C = q''w   Neumann condition
+A = 1 B = 1/h C = Tf     Mixed condition
+```
 
 ### Comments
 

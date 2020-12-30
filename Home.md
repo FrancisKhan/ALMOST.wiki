@@ -9,4 +9,4 @@ Wiki content:
 * [Tests](https://github.com/FrancisKhan/ALMOST/wiki/Tests)
 * [Input syntax](https://github.com/FrancisKhan/ALMOST/wiki/Input-syntax)
 * [Compilation](https://github.com/FrancisKhan/ALMOST/wiki/Compilation)
-
+* [Serpent to Almost Input Generator](https://github.com/FrancisKhan/ALMOST/wiki/Serpent-to-Almost-Input-Generator)

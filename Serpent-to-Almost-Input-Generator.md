@@ -11,4 +11,4 @@ The application can handle also multiple materials having temperature dependence
 ## Application parameters:
 * *Solver:* Diffusion or Transport (CPM). The cross sections will be prepared for Almost according to the selected solver.
 * *Leakage correction:* True or False. If true is selected, the cross sections will account for the leakage effect.
-* *Transport correction:* True or False. If true is selected, the transport cross sections for the diffusion solver, the total cross sections and scattering matrices for the transport solver, will be modified to account for linear scattering anisotropies.
+* *Transport correction:* True or False. If true is selected, the transport cross sections, for the diffusion solver, will be modified to account for linear scattering anisotropies. While for the transport (CPM) solver case, the total cross sections and scattering matrices will be modified.

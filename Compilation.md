@@ -19,3 +19,6 @@ cpack
 
 cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=mingw-w64_toolchain.cmake . \
 make
+
+### Compilation without GoogleTest:
+Set the CMake GOOGLE_TEST flag to FALSE in the ALMOST/CMakeLists.txt file

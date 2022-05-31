@@ -1,7 +1,7 @@
 ### Continuous integration philosophy
 
 ALMOST makes use of the C++ Google test library in order to follow a **Continuous Integration** approach.
-Every time changes are pushed to the master branch, two GitHub Workflows (Linux and Windows), are triggered. For the Linux workflow, the repository gets downloaded, the code is compiled in release mode and the integration tests are run. For Windows, all but the last step are followed. Because ALMOST Windows version is cross-compiled, it is then not possible to run Windows tests on Linux machine.
+Every time changes are pushed to the master branch, a Linux GitHub Workflow is triggered. Within the Linux workflow, the repository gets downloaded, the code is compiled in release mode and the integration tests are run.
 
 ### Integration tests
 
@@ -16,5 +16,4 @@ The comparisons can be seen in the spreadsheets in the inputs folder of the repo
 
 ### To run all the integration tests on your machine:
 
-ctest -VV (Linux) \
-.\test_almost.exe (Windows)
+ctest -VV

@@ -59,11 +59,15 @@ Not all of these parameters are needed by every solver.
 
 **max_iteration_number:** [*max*] Solver maximum iteration number `{diffusion, transport, heat, kinetics, coupled}`
 
-**albedo:** [*albedo*] [*a_left a_right*] Neutron albedo. For slab geometry and diffusion solver, it is possible to use different albedos for the left and right boundaries `{diffusion, transport}`
+**albedo:** [*albedo*] [*a_left a_right*] Neutron albedo. For slab geometry and diffusion solver, it is possible to use different albedos for the left and right boundaries. For the diffusion code periodic boundary conditions are available choosing 2.0 and 2.0 as values for the slab case `{diffusion, transport}`
 
 **energies:** [*energies*] Number of neutron energies. `{diffusion, transport}`
 
 **heat_boundary_conditions:** [*a_left b_left c_left a_right b_right c_right*] [*a_right b_right c_right*] Heat transfer boundaries conditions. 6 parameters are needed for the slab geometry case, 3 parameters for the cylindrical and spherical ones. `{heat}`
+
+**direction:** [*forward or adjoint*] Forward or adjoint calculation. `{diffusion}`
+
+**eigenmodes:** [*fundamental or all*] Calculates only the fundamental eigenmodes or all of them. `{diffusion, transport}`
 
 ```
 A = 1 B = 0   C = Tw     Dirichlet condition

@@ -1,6 +1,6 @@
 ### Running an ALMOST calculation
 
-ALMOST needs 3 input arguments to run: an input file, and output one and the level of logging. There are 5 levels of logging, they regulate the amount of information the user wants to print in the output file.
+ALMOST needs 3 input arguments to run: an input file, an output one and the level of logging. There are 5 levels of logging, they regulate the amount of information the user wants to print in the output file.
 
 #### Levels of logging:
 CRITICAL \
@@ -13,12 +13,9 @@ TRACE
 #### A typical ALMOST calculation can be run on Linux with the following command from the bash:
 *./app/almost inputs/coupledTest1.txt outputs/Out_coupledTest1.txt CRITICAL*
 
-#### while on Windows ALMOST can be run from the command prompt with a similar one:
-*almost.exe input.txt output.txt CRITICAL*
-
 ### Neutron diffusion stand-alone calculation
 
-This is a 2.0-meter slab reactor with a reflective boundary condition on the left and a zero incoming flux condition of the right.
+This is a 2.0-meter slab reactor with a reflective boundary condition on the left and a zero incoming flux condition on the right.
 The spatial domain is divided into 50 cells of material *M1*. The solver performs the calculation with two energy groups.
 
 ```
@@ -50,6 +47,8 @@ solver diffusion
 accuracy 1.0E-8
 max_iteration_number 20
 albedo 1.0 0.0
+direction forward
+eigenmodes fundamental
 energies  2
 ```
 
@@ -77,11 +76,12 @@ accuracy 1.0E-8
 max_iteration_number 30
 albedo 0.0
 energies  1
+eigenmodes fundamental
 ```
 
 ### Heat transfer stand-alone calculation
 
-This is a 0.1-meter cylindrical model with a fixed temperature boundary condition of the right (T = 20 C).
+This is a 0.1-meter cylindrical model with a fixed temperature boundary condition on the right (T = 20 C).
 The spatial domain is divided into 20 cells of material *M1*. In this case, it is worth noting how the thermal conductivity is temperature-dependent. Its value can be expressed as a polynomial function: *a0 + a1⋅T  + a1⋅T^2 + ... +*
 
 ```
@@ -151,6 +151,8 @@ accuracy 1.0E-5
 max_iteration_number 100
 albedo 0.0
 energies 1
+direction forward
+eigenmodes fundamental
 
 solver coupled
 accuracy 1.0E-6

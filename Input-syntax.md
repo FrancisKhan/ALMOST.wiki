@@ -6,6 +6,7 @@ Every ALMOST input follows the same structure, made of three sections:
 * main
 * materials
 * solvers
+* plots
 
 ALMOST reads only what it needs, if something is superfluous it will be ignored. If something is missing ALMOST will complain in the output with a message. Every input parameter read by ALMOST will be printed in the output file.
 
@@ -65,15 +66,19 @@ Not all of these parameters are needed by every solver.
 
 **heat_boundary_conditions:** [*a_left b_left c_left a_right b_right c_right*] [*a_right b_right c_right*] Heat transfer boundaries conditions. 6 parameters are needed for the slab geometry case, 3 parameters for the cylindrical and spherical ones. `{heat}`
 
-**direction:** [*forward or adjoint*] Forward or adjoint calculation. `{diffusion}`
-
-**eigenmodes:** [*fundamental or all*] Calculates only the fundamental eigenmodes or all of them. `{diffusion, transport}`
-
 ```
 A = 1 B = 0   C = Tw     Dirichlet condition
 A = 0 B = 1   C = q''w   Neumann condition
 A = 1 B = 1/h C = Tf     Mixed condition
 ```
+
+**direction:** [*forward or adjoint*] Forward or adjoint calculation. `{diffusion}`
+
+**eigenmodes:** [*fundamental or all*] Calculates only the fundamental eigenmodes or all of them. `{diffusion, transport}`
+
+### Plots section keywords
+
+**plots:** [*neutronflux adjointflux temperature powerdensity*] Generates plots for the aforementioned quantities. `{diffusion, transport, heat, coupled}`
 
 ### Comments
 
